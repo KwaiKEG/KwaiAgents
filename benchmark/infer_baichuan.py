@@ -1,8 +1,6 @@
 """
 benchmark形式评估集推理
 """
-import os
-os.environ["CUDA_VISIBLE_DEVICES"] = "7"
 import sys
 import time
 import copy
